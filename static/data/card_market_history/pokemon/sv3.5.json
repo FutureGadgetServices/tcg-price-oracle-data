@@ -1,19 +1,26 @@
 {
-  "last_updated": "2026-11-17T23:42:47.969853+00:00",
+  "last_updated": "2026-12-17T20:54:05.524773+00:00",
   "record_count": 1332,
   "data": [
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2026-03-01",
-      "grade_id": "ACE_10",
-      "market_price": 130.32,
+      "grade_id": "CGC_10_PRISTINE",
+      "market_price": 188.07,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2026-03-01",
-      "grade_id": "BGS_10",
-      "market_price": 209.0,
+      "grade_id": "TAG_10",
+      "market_price": 139.88,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_181",
+      "month": "2026-03-01",
+      "grade_id": "CGC_10",
+      "market_price": 71.99,
       "volume": null
     },
     {
@@ -33,8 +40,15 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2026-03-01",
-      "grade_id": "BGS_10_BL",
-      "market_price": 1045.0,
+      "grade_id": "RAW",
+      "market_price": 38.33,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_181",
+      "month": "2026-03-01",
+      "grade_id": "ACE_10",
+      "market_price": 130.32,
       "volume": null
     },
     {
@@ -47,36 +61,15 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2026-03-01",
-      "grade_id": "CGC_10_PRISTINE",
-      "market_price": 188.07,
+      "grade_id": "BGS_10_BL",
+      "market_price": 1045.0,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2026-03-01",
-      "grade_id": "TAG_10",
-      "market_price": 139.88,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_181",
-      "month": "2026-03-01",
-      "grade_id": "RAW",
-      "market_price": 38.33,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_181",
-      "month": "2026-03-01",
-      "grade_id": "CGC_10",
-      "market_price": 71.99,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_181",
-      "month": "2026-02-01",
-      "grade_id": "PSA_10",
-      "market_price": 153.25,
+      "grade_id": "BGS_10",
+      "market_price": 209.0,
       "volume": null
     },
     {
@@ -84,6 +77,13 @@
       "month": "2026-02-01",
       "grade_id": "GRADE_9",
       "market_price": 31.77,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_181",
+      "month": "2026-02-01",
+      "grade_id": "PSA_10",
+      "market_price": 153.25,
       "volume": null
     },
     {
@@ -117,8 +117,8 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2025-12-01",
-      "grade_id": "PSA_10",
-      "market_price": 145.69,
+      "grade_id": "GRADE_9",
+      "market_price": 26.0,
       "volume": null
     },
     {
@@ -131,15 +131,8 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2025-12-01",
-      "grade_id": "GRADE_9",
-      "market_price": 26.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_181",
-      "month": "2025-11-01",
-      "grade_id": "RAW",
-      "market_price": 21.58,
+      "grade_id": "PSA_10",
+      "market_price": 145.69,
       "volume": null
     },
     {
@@ -158,9 +151,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_181",
-      "month": "2025-10-01",
-      "grade_id": "PSA_10",
-      "market_price": 200.0,
+      "month": "2025-11-01",
+      "grade_id": "RAW",
+      "market_price": 21.58,
       "volume": null
     },
     {
@@ -179,6 +172,20 @@
     },
     {
       "card_id": "pokemon_sv3.5_181",
+      "month": "2025-10-01",
+      "grade_id": "PSA_10",
+      "market_price": 200.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_181",
+      "month": "2025-09-01",
+      "grade_id": "PSA_10",
+      "market_price": 192.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_181",
       "month": "2025-09-01",
       "grade_id": "RAW",
       "market_price": 23.25,
@@ -193,16 +200,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_181",
-      "month": "2025-09-01",
-      "grade_id": "PSA_10",
-      "market_price": 192.0,
+      "month": "2025-08-01",
+      "grade_id": "GRADE_9",
+      "market_price": 22.97,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2025-08-01",
-      "grade_id": "GRADE_9",
-      "market_price": 22.97,
+      "grade_id": "RAW",
+      "market_price": 19.99,
       "volume": null
     },
     {
@@ -214,9 +221,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_181",
-      "month": "2025-08-01",
+      "month": "2025-07-01",
       "grade_id": "RAW",
-      "market_price": 19.99,
+      "market_price": 18.72,
       "volume": null
     },
     {
@@ -235,16 +242,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_181",
-      "month": "2025-07-01",
-      "grade_id": "RAW",
-      "market_price": 18.72,
+      "month": "2025-06-01",
+      "grade_id": "PSA_10",
+      "market_price": 100.75,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2025-06-01",
-      "grade_id": "PSA_10",
-      "market_price": 100.75,
+      "grade_id": "GRADE_9",
+      "market_price": 21.28,
       "volume": null
     },
     {
@@ -256,9 +263,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_181",
-      "month": "2025-06-01",
-      "grade_id": "GRADE_9",
-      "market_price": 21.28,
+      "month": "2025-05-01",
+      "grade_id": "PSA_10",
+      "market_price": 115.0,
       "volume": null
     },
     {
@@ -273,13 +280,6 @@
       "month": "2025-05-01",
       "grade_id": "GRADE_9",
       "market_price": 24.05,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_181",
-      "month": "2025-05-01",
-      "grade_id": "PSA_10",
-      "market_price": 115.0,
       "volume": null
     },
     {
@@ -306,15 +306,15 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2025-03-01",
-      "grade_id": "PSA_10",
-      "market_price": 134.81,
+      "grade_id": "RAW",
+      "market_price": 26.03,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2025-03-01",
-      "grade_id": "RAW",
-      "market_price": 26.03,
+      "grade_id": "PSA_10",
+      "market_price": 134.81,
       "volume": null
     },
     {
@@ -327,8 +327,8 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2025-02-01",
-      "grade_id": "GRADE_9",
-      "market_price": 32.5,
+      "grade_id": "PSA_10",
+      "market_price": 143.91,
       "volume": null
     },
     {
@@ -341,8 +341,8 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2025-02-01",
-      "grade_id": "PSA_10",
-      "market_price": 143.91,
+      "grade_id": "GRADE_9",
+      "market_price": 32.5,
       "volume": null
     },
     {
@@ -369,13 +369,6 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2024-12-01",
-      "grade_id": "RAW",
-      "market_price": 23.99,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_181",
-      "month": "2024-12-01",
       "grade_id": "PSA_10",
       "market_price": 102.75,
       "volume": null
@@ -389,9 +382,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_181",
-      "month": "2024-11-01",
+      "month": "2024-12-01",
       "grade_id": "RAW",
-      "market_price": 22.68,
+      "market_price": 23.99,
       "volume": null
     },
     {
@@ -410,9 +403,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_181",
-      "month": "2024-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 26.2,
+      "month": "2024-11-01",
+      "grade_id": "RAW",
+      "market_price": 22.68,
       "volume": null
     },
     {
@@ -427,6 +420,13 @@
       "month": "2024-10-01",
       "grade_id": "RAW",
       "market_price": 17.4,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_181",
+      "month": "2024-10-01",
+      "grade_id": "GRADE_9",
+      "market_price": 26.2,
       "volume": null
     },
     {
@@ -453,15 +453,15 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2024-08-01",
-      "grade_id": "RAW",
-      "market_price": 15.0,
+      "grade_id": "GRADE_9",
+      "market_price": 19.75,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2024-08-01",
-      "grade_id": "GRADE_9",
-      "market_price": 19.75,
+      "grade_id": "RAW",
+      "market_price": 15.0,
       "volume": null
     },
     {
@@ -481,15 +481,15 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2024-07-01",
-      "grade_id": "RAW",
-      "market_price": 15.5,
+      "grade_id": "PSA_10",
+      "market_price": 67.09,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2024-07-01",
-      "grade_id": "PSA_10",
-      "market_price": 67.09,
+      "grade_id": "RAW",
+      "market_price": 15.5,
       "volume": null
     },
     {
@@ -502,15 +502,22 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2024-06-01",
+      "grade_id": "PSA_10",
+      "market_price": 56.32,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_181",
+      "month": "2024-06-01",
       "grade_id": "GRADE_9",
       "market_price": 24.0,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_181",
-      "month": "2024-06-01",
-      "grade_id": "PSA_10",
-      "market_price": 56.32,
+      "month": "2024-05-01",
+      "grade_id": "GRADE_9",
+      "market_price": 22.59,
       "volume": null
     },
     {
@@ -525,13 +532,6 @@
       "month": "2024-05-01",
       "grade_id": "PSA_10",
       "market_price": 51.5,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_181",
-      "month": "2024-05-01",
-      "grade_id": "GRADE_9",
-      "market_price": 22.59,
       "volume": null
     },
     {
@@ -558,13 +558,6 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2024-03-01",
-      "grade_id": "RAW",
-      "market_price": 13.25,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_181",
-      "month": "2024-03-01",
       "grade_id": "PSA_10",
       "market_price": 58.48,
       "volume": null
@@ -574,6 +567,13 @@
       "month": "2024-03-01",
       "grade_id": "GRADE_9",
       "market_price": 36.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_181",
+      "month": "2024-03-01",
+      "grade_id": "RAW",
+      "market_price": 13.25,
       "volume": null
     },
     {
@@ -600,13 +600,6 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2024-01-01",
-      "grade_id": "PSA_10",
-      "market_price": 81.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_181",
-      "month": "2024-01-01",
       "grade_id": "GRADE_9",
       "market_price": 24.5,
       "volume": null
@@ -620,9 +613,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_181",
-      "month": "2023-12-01",
+      "month": "2024-01-01",
       "grade_id": "PSA_10",
-      "market_price": 100.0,
+      "market_price": 81.0,
       "volume": null
     },
     {
@@ -641,9 +634,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_181",
-      "month": "2023-11-01",
+      "month": "2023-12-01",
       "grade_id": "PSA_10",
-      "market_price": 129.88,
+      "market_price": 100.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_181",
+      "month": "2023-11-01",
+      "grade_id": "GRADE_9",
+      "market_price": 35.0,
       "volume": null
     },
     {
@@ -656,8 +656,15 @@
     {
       "card_id": "pokemon_sv3.5_181",
       "month": "2023-11-01",
+      "grade_id": "PSA_10",
+      "market_price": 129.88,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_181",
+      "month": "2023-10-01",
       "grade_id": "GRADE_9",
-      "market_price": 35.0,
+      "market_price": 37.0,
       "volume": null
     },
     {
@@ -676,20 +683,6 @@
     },
     {
       "card_id": "pokemon_sv3.5_181",
-      "month": "2023-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 37.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_181",
-      "month": "2023-09-01",
-      "grade_id": "PSA_10",
-      "market_price": 78.97,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_181",
       "month": "2023-09-01",
       "grade_id": "RAW",
       "market_price": 13.07,
@@ -700,6 +693,13 @@
       "month": "2023-09-01",
       "grade_id": "GRADE_9",
       "market_price": 22.6,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_181",
+      "month": "2023-09-01",
+      "grade_id": "PSA_10",
+      "market_price": 78.97,
       "volume": null
     },
     {
@@ -3750,8 +3750,8 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2026-03-01",
-      "grade_id": "PSA_10",
-      "market_price": 360.95,
+      "grade_id": "SGC_10",
+      "market_price": 144.25,
       "volume": null
     },
     {
@@ -3764,13 +3764,6 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2026-03-01",
-      "grade_id": "ACE_10",
-      "market_price": 200.31,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_198",
-      "month": "2026-03-01",
       "grade_id": "CGC_10",
       "market_price": 216.04,
       "volume": null
@@ -3778,15 +3771,8 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2026-03-01",
-      "grade_id": "BGS_10_BL",
-      "market_price": 5000.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_198",
-      "month": "2026-03-01",
-      "grade_id": "TAG_10",
-      "market_price": 304.14,
+      "grade_id": "ACE_10",
+      "market_price": 200.31,
       "volume": null
     },
     {
@@ -3806,8 +3792,22 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2026-03-01",
-      "grade_id": "SGC_10",
-      "market_price": 144.25,
+      "grade_id": "PSA_10",
+      "market_price": 360.95,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_198",
+      "month": "2026-03-01",
+      "grade_id": "BGS_10_BL",
+      "market_price": 5000.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_198",
+      "month": "2026-03-01",
+      "grade_id": "TAG_10",
+      "market_price": 304.14,
       "volume": null
     },
     {
@@ -3820,22 +3820,22 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2026-02-01",
-      "grade_id": "GRADE_9",
-      "market_price": 96.28,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_198",
-      "month": "2026-02-01",
       "grade_id": "RAW",
       "market_price": 85.01,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_198",
-      "month": "2026-01-01",
+      "month": "2026-02-01",
       "grade_id": "GRADE_9",
-      "market_price": 77.43,
+      "market_price": 96.28,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_198",
+      "month": "2026-01-01",
+      "grade_id": "RAW",
+      "market_price": 71.83,
       "volume": null
     },
     {
@@ -3848,8 +3848,15 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2026-01-01",
+      "grade_id": "GRADE_9",
+      "market_price": 77.43,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_198",
+      "month": "2025-12-01",
       "grade_id": "RAW",
-      "market_price": 71.83,
+      "market_price": 72.59,
       "volume": null
     },
     {
@@ -3868,16 +3875,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_198",
-      "month": "2025-12-01",
-      "grade_id": "RAW",
-      "market_price": 72.59,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_198",
       "month": "2025-11-01",
-      "grade_id": "GRADE_9",
-      "market_price": 79.59,
+      "grade_id": "RAW",
+      "market_price": 74.28,
       "volume": null
     },
     {
@@ -3890,8 +3890,8 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2025-11-01",
-      "grade_id": "RAW",
-      "market_price": 74.28,
+      "grade_id": "GRADE_9",
+      "market_price": 79.59,
       "volume": null
     },
     {
@@ -3918,8 +3918,8 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2025-09-01",
-      "grade_id": "RAW",
-      "market_price": 75.39,
+      "grade_id": "GRADE_9",
+      "market_price": 84.79,
       "volume": null
     },
     {
@@ -3932,8 +3932,15 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2025-09-01",
-      "grade_id": "GRADE_9",
-      "market_price": 84.79,
+      "grade_id": "RAW",
+      "market_price": 75.39,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_198",
+      "month": "2025-08-01",
+      "grade_id": "PSA_10",
+      "market_price": 310.43,
       "volume": null
     },
     {
@@ -3952,16 +3959,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_198",
-      "month": "2025-08-01",
-      "grade_id": "PSA_10",
-      "market_price": 310.43,
+      "month": "2025-07-01",
+      "grade_id": "GRADE_9",
+      "market_price": 63.0,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2025-07-01",
-      "grade_id": "GRADE_9",
-      "market_price": 63.0,
+      "grade_id": "PSA_10",
+      "market_price": 247.02,
       "volume": null
     },
     {
@@ -3973,9 +3980,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_198",
-      "month": "2025-07-01",
-      "grade_id": "PSA_10",
-      "market_price": 247.02,
+      "month": "2025-06-01",
+      "grade_id": "GRADE_9",
+      "market_price": 60.0,
       "volume": null
     },
     {
@@ -3988,15 +3995,15 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2025-06-01",
-      "grade_id": "GRADE_9",
-      "market_price": 60.0,
+      "grade_id": "RAW",
+      "market_price": 55.5,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_198",
-      "month": "2025-06-01",
+      "month": "2025-05-01",
       "grade_id": "RAW",
-      "market_price": 55.5,
+      "market_price": 60.0,
       "volume": null
     },
     {
@@ -4009,22 +4016,8 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2025-05-01",
-      "grade_id": "RAW",
-      "market_price": 60.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_198",
-      "month": "2025-05-01",
       "grade_id": "GRADE_9",
       "market_price": 63.76,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_198",
-      "month": "2025-04-01",
-      "grade_id": "PSA_10",
-      "market_price": 262.5,
       "volume": null
     },
     {
@@ -4037,15 +4030,15 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2025-04-01",
-      "grade_id": "GRADE_9",
-      "market_price": 72.0,
+      "grade_id": "PSA_10",
+      "market_price": 262.5,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_198",
-      "month": "2025-03-01",
-      "grade_id": "PSA_10",
-      "market_price": 309.33,
+      "month": "2025-04-01",
+      "grade_id": "GRADE_9",
+      "market_price": 72.0,
       "volume": null
     },
     {
@@ -4058,15 +4051,15 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2025-03-01",
-      "grade_id": "GRADE_9",
-      "market_price": 80.0,
+      "grade_id": "PSA_10",
+      "market_price": 309.33,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_198",
-      "month": "2025-02-01",
-      "grade_id": "RAW",
-      "market_price": 78.0,
+      "month": "2025-03-01",
+      "grade_id": "GRADE_9",
+      "market_price": 80.0,
       "volume": null
     },
     {
@@ -4085,9 +4078,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_198",
+      "month": "2025-02-01",
+      "grade_id": "RAW",
+      "market_price": 78.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_198",
       "month": "2025-01-01",
-      "grade_id": "GRADE_9",
-      "market_price": 76.33,
+      "grade_id": "RAW",
+      "market_price": 68.8,
       "volume": null
     },
     {
@@ -4100,8 +4100,8 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2025-01-01",
-      "grade_id": "RAW",
-      "market_price": 68.8,
+      "grade_id": "GRADE_9",
+      "market_price": 76.33,
       "volume": null
     },
     {
@@ -4114,15 +4114,15 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2024-12-01",
-      "grade_id": "GRADE_9",
-      "market_price": 68.0,
+      "grade_id": "PSA_10",
+      "market_price": 232.5,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2024-12-01",
-      "grade_id": "PSA_10",
-      "market_price": 232.5,
+      "grade_id": "GRADE_9",
+      "market_price": 68.0,
       "volume": null
     },
     {
@@ -4149,8 +4149,8 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2024-10-01",
-      "grade_id": "PSA_10",
-      "market_price": 255.75,
+      "grade_id": "RAW",
+      "market_price": 59.77,
       "volume": null
     },
     {
@@ -4163,15 +4163,8 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2024-10-01",
-      "grade_id": "RAW",
-      "market_price": 59.77,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_198",
-      "month": "2024-09-01",
-      "grade_id": "GRADE_9",
-      "market_price": 45.44,
+      "grade_id": "PSA_10",
+      "market_price": 255.75,
       "volume": null
     },
     {
@@ -4190,16 +4183,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_198",
-      "month": "2024-08-01",
-      "grade_id": "PSA_10",
-      "market_price": 143.45,
+      "month": "2024-09-01",
+      "grade_id": "GRADE_9",
+      "market_price": 45.44,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2024-08-01",
-      "grade_id": "RAW",
-      "market_price": 35.0,
+      "grade_id": "PSA_10",
+      "market_price": 143.45,
       "volume": null
     },
     {
@@ -4211,9 +4204,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_198",
-      "month": "2024-07-01",
-      "grade_id": "PSA_10",
-      "market_price": 153.21,
+      "month": "2024-08-01",
+      "grade_id": "RAW",
+      "market_price": 35.0,
       "volume": null
     },
     {
@@ -4232,9 +4225,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_198",
-      "month": "2024-06-01",
+      "month": "2024-07-01",
       "grade_id": "PSA_10",
-      "market_price": 160.0,
+      "market_price": 153.21,
       "volume": null
     },
     {
@@ -4253,9 +4246,23 @@
     },
     {
       "card_id": "pokemon_sv3.5_198",
+      "month": "2024-06-01",
+      "grade_id": "PSA_10",
+      "market_price": 160.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_198",
       "month": "2024-05-01",
       "grade_id": "GRADE_9",
       "market_price": 44.84,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_198",
+      "month": "2024-05-01",
+      "grade_id": "RAW",
+      "market_price": 37.44,
       "volume": null
     },
     {
@@ -4267,9 +4274,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_198",
-      "month": "2024-05-01",
-      "grade_id": "RAW",
-      "market_price": 37.44,
+      "month": "2024-04-01",
+      "grade_id": "GRADE_9",
+      "market_price": 37.5,
       "volume": null
     },
     {
@@ -4282,13 +4289,6 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2024-04-01",
-      "grade_id": "GRADE_9",
-      "market_price": 37.5,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_198",
-      "month": "2024-04-01",
       "grade_id": "RAW",
       "market_price": 34.5,
       "volume": null
@@ -4296,8 +4296,8 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2024-03-01",
-      "grade_id": "GRADE_9",
-      "market_price": 46.16,
+      "grade_id": "PSA_10",
+      "market_price": 125.0,
       "volume": null
     },
     {
@@ -4310,15 +4310,8 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2024-03-01",
-      "grade_id": "PSA_10",
-      "market_price": 125.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_198",
-      "month": "2024-02-01",
-      "grade_id": "PSA_10",
-      "market_price": 150.91,
+      "grade_id": "GRADE_9",
+      "market_price": 46.16,
       "volume": null
     },
     {
@@ -4331,6 +4324,13 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2024-02-01",
+      "grade_id": "PSA_10",
+      "market_price": 150.91,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_198",
+      "month": "2024-02-01",
       "grade_id": "GRADE_9",
       "market_price": 43.48,
       "volume": null
@@ -4338,8 +4338,8 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2024-01-01",
-      "grade_id": "RAW",
-      "market_price": 37.04,
+      "grade_id": "GRADE_9",
+      "market_price": 49.0,
       "volume": null
     },
     {
@@ -4352,15 +4352,15 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2024-01-01",
-      "grade_id": "GRADE_9",
-      "market_price": 49.0,
+      "grade_id": "RAW",
+      "market_price": 37.04,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2023-12-01",
-      "grade_id": "PSA_10",
-      "market_price": 212.31,
+      "grade_id": "RAW",
+      "market_price": 38.0,
       "volume": null
     },
     {
@@ -4373,8 +4373,8 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2023-12-01",
-      "grade_id": "RAW",
-      "market_price": 38.0,
+      "grade_id": "PSA_10",
+      "market_price": 212.31,
       "volume": null
     },
     {
@@ -4387,22 +4387,22 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2023-11-01",
-      "grade_id": "RAW",
-      "market_price": 40.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_198",
-      "month": "2023-11-01",
       "grade_id": "PSA_10",
       "market_price": 279.35,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_198",
+      "month": "2023-11-01",
+      "grade_id": "RAW",
+      "market_price": 40.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_198",
       "month": "2023-10-01",
-      "grade_id": "PSA_10",
-      "market_price": 277.0,
+      "grade_id": "GRADE_9",
+      "market_price": 67.0,
       "volume": null
     },
     {
@@ -4415,8 +4415,15 @@
     {
       "card_id": "pokemon_sv3.5_198",
       "month": "2023-10-01",
+      "grade_id": "PSA_10",
+      "market_price": 277.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_198",
+      "month": "2023-09-01",
       "grade_id": "GRADE_9",
-      "market_price": 67.0,
+      "market_price": 63.54,
       "volume": null
     },
     {
@@ -4434,10 +4441,10 @@
       "volume": null
     },
     {
-      "card_id": "pokemon_sv3.5_198",
-      "month": "2023-09-01",
-      "grade_id": "GRADE_9",
-      "market_price": 63.54,
+      "card_id": "pokemon_sv3.5_199",
+      "month": "2026-03-01",
+      "grade_id": "RAW",
+      "market_price": 306.0,
       "volume": null
     },
     {
@@ -4450,43 +4457,8 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2026-03-01",
-      "grade_id": "CGC_10_PRISTINE",
-      "market_price": 1777.45,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_199",
-      "month": "2026-03-01",
-      "grade_id": "RAW",
-      "market_price": 306.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_199",
-      "month": "2026-03-01",
       "grade_id": "PSA_10",
       "market_price": 1335.84,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_199",
-      "month": "2026-03-01",
-      "grade_id": "GRADE_9",
-      "market_price": 391.15,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_199",
-      "month": "2026-03-01",
-      "grade_id": "TAG_10",
-      "market_price": 1120.68,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_199",
-      "month": "2026-03-01",
-      "grade_id": "ACE_10",
-      "market_price": 635.34,
       "volume": null
     },
     {
@@ -4499,6 +4471,34 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2026-03-01",
+      "grade_id": "BGS_10_BL",
+      "market_price": 19500.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_199",
+      "month": "2026-03-01",
+      "grade_id": "ACE_10",
+      "market_price": 635.34,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_199",
+      "month": "2026-03-01",
+      "grade_id": "TAG_10",
+      "market_price": 1120.68,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_199",
+      "month": "2026-03-01",
+      "grade_id": "GRADE_9",
+      "market_price": 391.15,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_199",
+      "month": "2026-03-01",
       "grade_id": "CGC_10",
       "market_price": 560.36,
       "volume": null
@@ -4506,8 +4506,8 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2026-03-01",
-      "grade_id": "BGS_10_BL",
-      "market_price": 19500.0,
+      "grade_id": "CGC_10_PRISTINE",
+      "market_price": 1777.45,
       "volume": null
     },
     {
@@ -4534,8 +4534,8 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2026-01-01",
-      "grade_id": "PSA_10",
-      "market_price": 1132.73,
+      "grade_id": "RAW",
+      "market_price": 245.16,
       "volume": null
     },
     {
@@ -4548,8 +4548,8 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2026-01-01",
-      "grade_id": "RAW",
-      "market_price": 245.16,
+      "grade_id": "PSA_10",
+      "market_price": 1132.73,
       "volume": null
     },
     {
@@ -4562,15 +4562,15 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2025-12-01",
-      "grade_id": "PSA_10",
-      "market_price": 910.0,
+      "grade_id": "RAW",
+      "market_price": 237.86,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2025-12-01",
-      "grade_id": "RAW",
-      "market_price": 237.86,
+      "grade_id": "PSA_10",
+      "market_price": 910.0,
       "volume": null
     },
     {
@@ -4583,15 +4583,15 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2025-11-01",
-      "grade_id": "RAW",
-      "market_price": 231.5,
+      "grade_id": "GRADE_9",
+      "market_price": 260.0,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2025-11-01",
-      "grade_id": "GRADE_9",
-      "market_price": 260.0,
+      "grade_id": "RAW",
+      "market_price": 231.5,
       "volume": null
     },
     {
@@ -4618,13 +4618,6 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2025-09-01",
-      "grade_id": "PSA_10",
-      "market_price": 1347.89,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_199",
-      "month": "2025-09-01",
       "grade_id": "RAW",
       "market_price": 297.94,
       "volume": null
@@ -4638,16 +4631,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_199",
-      "month": "2025-08-01",
-      "grade_id": "GRADE_9",
-      "market_price": 242.04,
+      "month": "2025-09-01",
+      "grade_id": "PSA_10",
+      "market_price": 1347.89,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2025-08-01",
-      "grade_id": "PSA_10",
-      "market_price": 992.38,
+      "grade_id": "GRADE_9",
+      "market_price": 242.04,
       "volume": null
     },
     {
@@ -4659,9 +4652,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_199",
-      "month": "2025-07-01",
-      "grade_id": "GRADE_9",
-      "market_price": 200.0,
+      "month": "2025-08-01",
+      "grade_id": "PSA_10",
+      "market_price": 992.38,
       "volume": null
     },
     {
@@ -4674,6 +4667,13 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2025-07-01",
+      "grade_id": "GRADE_9",
+      "market_price": 200.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_199",
+      "month": "2025-07-01",
       "grade_id": "RAW",
       "market_price": 185.0,
       "volume": null
@@ -4681,8 +4681,8 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2025-06-01",
-      "grade_id": "GRADE_9",
-      "market_price": 197.58,
+      "grade_id": "PSA_10",
+      "market_price": 700.0,
       "volume": null
     },
     {
@@ -4695,8 +4695,8 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2025-06-01",
-      "grade_id": "PSA_10",
-      "market_price": 700.0,
+      "grade_id": "GRADE_9",
+      "market_price": 197.58,
       "volume": null
     },
     {
@@ -4730,15 +4730,22 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2025-04-01",
+      "grade_id": "RAW",
+      "market_price": 205.93,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_199",
+      "month": "2025-04-01",
       "grade_id": "PSA_10",
       "market_price": 768.91,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_199",
-      "month": "2025-04-01",
+      "month": "2025-03-01",
       "grade_id": "RAW",
-      "market_price": 205.93,
+      "market_price": 232.64,
       "volume": null
     },
     {
@@ -4757,16 +4764,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_199",
-      "month": "2025-03-01",
-      "grade_id": "RAW",
-      "market_price": 232.64,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_199",
       "month": "2025-02-01",
-      "grade_id": "RAW",
-      "market_price": 250.0,
+      "grade_id": "GRADE_9",
+      "market_price": 265.32,
       "volume": null
     },
     {
@@ -4779,8 +4779,15 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2025-02-01",
-      "grade_id": "GRADE_9",
-      "market_price": 265.32,
+      "grade_id": "RAW",
+      "market_price": 250.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_199",
+      "month": "2025-01-01",
+      "grade_id": "PSA_10",
+      "market_price": 877.0,
       "volume": null
     },
     {
@@ -4799,9 +4806,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_199",
-      "month": "2025-01-01",
-      "grade_id": "PSA_10",
-      "market_price": 877.0,
+      "month": "2024-12-01",
+      "grade_id": "GRADE_9",
+      "market_price": 202.9,
       "volume": null
     },
     {
@@ -4820,9 +4827,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_199",
-      "month": "2024-12-01",
-      "grade_id": "GRADE_9",
-      "market_price": 202.9,
+      "month": "2024-11-01",
+      "grade_id": "PSA_10",
+      "market_price": 563.29,
       "volume": null
     },
     {
@@ -4835,13 +4842,6 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2024-11-01",
-      "grade_id": "PSA_10",
-      "market_price": 563.29,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_199",
-      "month": "2024-11-01",
       "grade_id": "GRADE_9",
       "market_price": 191.13,
       "volume": null
@@ -4849,8 +4849,8 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2024-10-01",
-      "grade_id": "PSA_10",
-      "market_price": 614.5,
+      "grade_id": "GRADE_9",
+      "market_price": 204.0,
       "volume": null
     },
     {
@@ -4863,8 +4863,8 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2024-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 204.0,
+      "grade_id": "PSA_10",
+      "market_price": 614.5,
       "volume": null
     },
     {
@@ -4912,8 +4912,8 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2024-07-01",
-      "grade_id": "PSA_10",
-      "market_price": 330.93,
+      "grade_id": "RAW",
+      "market_price": 99.0,
       "volume": null
     },
     {
@@ -4926,8 +4926,8 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2024-07-01",
-      "grade_id": "RAW",
-      "market_price": 99.0,
+      "grade_id": "PSA_10",
+      "market_price": 330.93,
       "volume": null
     },
     {
@@ -4961,15 +4961,15 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2024-05-01",
-      "grade_id": "RAW",
-      "market_price": 100.0,
+      "grade_id": "PSA_10",
+      "market_price": 361.13,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2024-05-01",
-      "grade_id": "PSA_10",
-      "market_price": 361.13,
+      "grade_id": "RAW",
+      "market_price": 100.0,
       "volume": null
     },
     {
@@ -4996,13 +4996,6 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2024-03-01",
-      "grade_id": "RAW",
-      "market_price": 94.91,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_199",
-      "month": "2024-03-01",
       "grade_id": "PSA_10",
       "market_price": 305.01,
       "volume": null
@@ -5010,15 +5003,15 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2024-03-01",
-      "grade_id": "GRADE_9",
-      "market_price": 112.0,
+      "grade_id": "RAW",
+      "market_price": 94.91,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_199",
-      "month": "2024-02-01",
+      "month": "2024-03-01",
       "grade_id": "GRADE_9",
-      "market_price": 107.0,
+      "market_price": 112.0,
       "volume": null
     },
     {
@@ -5037,9 +5030,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_199",
-      "month": "2024-01-01",
-      "grade_id": "RAW",
-      "market_price": 101.75,
+      "month": "2024-02-01",
+      "grade_id": "GRADE_9",
+      "market_price": 107.0,
       "volume": null
     },
     {
@@ -5052,15 +5045,15 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2024-01-01",
-      "grade_id": "PSA_10",
-      "market_price": 400.0,
+      "grade_id": "RAW",
+      "market_price": 101.75,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_199",
-      "month": "2023-12-01",
-      "grade_id": "RAW",
-      "market_price": 107.69,
+      "month": "2024-01-01",
+      "grade_id": "PSA_10",
+      "market_price": 400.0,
       "volume": null
     },
     {
@@ -5079,9 +5072,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_199",
-      "month": "2023-11-01",
-      "grade_id": "PSA_10",
-      "market_price": 514.99,
+      "month": "2023-12-01",
+      "grade_id": "RAW",
+      "market_price": 107.69,
       "volume": null
     },
     {
@@ -5100,9 +5093,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_199",
-      "month": "2023-10-01",
+      "month": "2023-11-01",
       "grade_id": "PSA_10",
-      "market_price": 660.0,
+      "market_price": 514.99,
       "volume": null
     },
     {
@@ -5110,6 +5103,13 @@
       "month": "2023-10-01",
       "grade_id": "RAW",
       "market_price": 108.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_199",
+      "month": "2023-10-01",
+      "grade_id": "PSA_10",
+      "market_price": 660.0,
       "volume": null
     },
     {
@@ -5129,22 +5129,22 @@
     {
       "card_id": "pokemon_sv3.5_199",
       "month": "2023-09-01",
-      "grade_id": "PSA_10",
-      "market_price": 561.34,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_199",
-      "month": "2023-09-01",
       "grade_id": "RAW",
       "market_price": 109.99,
       "volume": null
     },
     {
+      "card_id": "pokemon_sv3.5_199",
+      "month": "2023-09-01",
+      "grade_id": "PSA_10",
+      "market_price": 561.34,
+      "volume": null
+    },
+    {
       "card_id": "pokemon_sv3.5_200",
       "month": "2026-03-01",
-      "grade_id": "BGS_10",
-      "market_price": 838.0,
+      "grade_id": "ACE_10",
+      "market_price": 275.87,
       "volume": null
     },
     {
@@ -5157,8 +5157,22 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2026-03-01",
-      "grade_id": "ACE_10",
-      "market_price": 275.87,
+      "grade_id": "CGC_10",
+      "market_price": 200.79,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_200",
+      "month": "2026-03-01",
+      "grade_id": "RAW",
+      "market_price": 127.5,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_200",
+      "month": "2026-03-01",
+      "grade_id": "TAG_10",
+      "market_price": 358.24,
       "volume": null
     },
     {
@@ -5178,27 +5192,6 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2026-03-01",
-      "grade_id": "PSA_10",
-      "market_price": 506.66,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_200",
-      "month": "2026-03-01",
-      "grade_id": "RAW",
-      "market_price": 127.5,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_200",
-      "month": "2026-03-01",
-      "grade_id": "CGC_10",
-      "market_price": 200.79,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_200",
-      "month": "2026-03-01",
       "grade_id": "SGC_10",
       "market_price": 168.92,
       "volume": null
@@ -5206,8 +5199,22 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2026-03-01",
-      "grade_id": "TAG_10",
-      "market_price": 358.24,
+      "grade_id": "BGS_10",
+      "market_price": 838.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_200",
+      "month": "2026-03-01",
+      "grade_id": "PSA_10",
+      "market_price": 506.66,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_200",
+      "month": "2026-02-01",
+      "grade_id": "GRADE_9",
+      "market_price": 112.5,
       "volume": null
     },
     {
@@ -5226,9 +5233,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_200",
-      "month": "2026-02-01",
+      "month": "2026-01-01",
       "grade_id": "GRADE_9",
-      "market_price": 112.5,
+      "market_price": 90.0,
       "volume": null
     },
     {
@@ -5236,13 +5243,6 @@
       "month": "2026-01-01",
       "grade_id": "PSA_10",
       "market_price": 363.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_200",
-      "month": "2026-01-01",
-      "grade_id": "GRADE_9",
-      "market_price": 90.0,
       "volume": null
     },
     {
@@ -5262,15 +5262,15 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2025-12-01",
-      "grade_id": "PSA_10",
-      "market_price": 327.5,
+      "grade_id": "GRADE_9",
+      "market_price": 81.29,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2025-12-01",
-      "grade_id": "GRADE_9",
-      "market_price": 81.29,
+      "grade_id": "PSA_10",
+      "market_price": 327.5,
       "volume": null
     },
     {
@@ -5297,13 +5297,6 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2025-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 90.56,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_200",
-      "month": "2025-10-01",
       "grade_id": "PSA_10",
       "market_price": 434.84,
       "volume": null
@@ -5317,9 +5310,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_200",
-      "month": "2025-09-01",
-      "grade_id": "PSA_10",
-      "market_price": 445.0,
+      "month": "2025-10-01",
+      "grade_id": "GRADE_9",
+      "market_price": 90.56,
       "volume": null
     },
     {
@@ -5327,6 +5320,13 @@
       "month": "2025-09-01",
       "grade_id": "GRADE_9",
       "market_price": 95.3,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_200",
+      "month": "2025-09-01",
+      "grade_id": "PSA_10",
+      "market_price": 445.0,
       "volume": null
     },
     {
@@ -5346,15 +5346,15 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2025-08-01",
-      "grade_id": "GRADE_9",
-      "market_price": 76.0,
+      "grade_id": "PSA_10",
+      "market_price": 339.67,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2025-08-01",
-      "grade_id": "PSA_10",
-      "market_price": 339.67,
+      "grade_id": "GRADE_9",
+      "market_price": 76.0,
       "volume": null
     },
     {
@@ -5367,15 +5367,15 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2025-07-01",
-      "grade_id": "PSA_10",
-      "market_price": 258.5,
+      "grade_id": "GRADE_9",
+      "market_price": 67.21,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2025-07-01",
-      "grade_id": "GRADE_9",
-      "market_price": 67.21,
+      "grade_id": "PSA_10",
+      "market_price": 258.5,
       "volume": null
     },
     {
@@ -5423,6 +5423,13 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2025-04-01",
+      "grade_id": "RAW",
+      "market_price": 67.93,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_200",
+      "month": "2025-04-01",
       "grade_id": "GRADE_9",
       "market_price": 73.01,
       "volume": null
@@ -5432,13 +5439,6 @@
       "month": "2025-04-01",
       "grade_id": "PSA_10",
       "market_price": 314.5,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_200",
-      "month": "2025-04-01",
-      "grade_id": "RAW",
-      "market_price": 67.93,
       "volume": null
     },
     {
@@ -5465,13 +5465,6 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2025-02-01",
-      "grade_id": "GRADE_9",
-      "market_price": 89.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_200",
-      "month": "2025-02-01",
       "grade_id": "RAW",
       "market_price": 82.0,
       "volume": null
@@ -5479,15 +5472,15 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2025-02-01",
-      "grade_id": "PSA_10",
-      "market_price": 337.5,
+      "grade_id": "GRADE_9",
+      "market_price": 89.0,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_200",
-      "month": "2025-01-01",
-      "grade_id": "GRADE_9",
-      "market_price": 79.64,
+      "month": "2025-02-01",
+      "grade_id": "PSA_10",
+      "market_price": 337.5,
       "volume": null
     },
     {
@@ -5502,6 +5495,13 @@
       "month": "2025-01-01",
       "grade_id": "RAW",
       "market_price": 79.59,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_200",
+      "month": "2025-01-01",
+      "grade_id": "GRADE_9",
+      "market_price": 79.64,
       "volume": null
     },
     {
@@ -5535,15 +5535,15 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2024-11-01",
-      "grade_id": "PSA_10",
-      "market_price": 256.24,
+      "grade_id": "GRADE_9",
+      "market_price": 73.74,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2024-11-01",
-      "grade_id": "GRADE_9",
-      "market_price": 73.74,
+      "grade_id": "PSA_10",
+      "market_price": 256.24,
       "volume": null
     },
     {
@@ -5570,15 +5570,15 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2024-09-01",
-      "grade_id": "GRADE_9",
-      "market_price": 46.4,
+      "grade_id": "RAW",
+      "market_price": 44.72,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2024-09-01",
-      "grade_id": "RAW",
-      "market_price": 44.72,
+      "grade_id": "GRADE_9",
+      "market_price": 46.4,
       "volume": null
     },
     {
@@ -5612,8 +5612,8 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2024-07-01",
-      "grade_id": "PSA_10",
-      "market_price": 160.0,
+      "grade_id": "GRADE_9",
+      "market_price": 45.0,
       "volume": null
     },
     {
@@ -5626,15 +5626,15 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2024-07-01",
-      "grade_id": "GRADE_9",
-      "market_price": 45.0,
+      "grade_id": "PSA_10",
+      "market_price": 160.0,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2024-06-01",
-      "grade_id": "GRADE_9",
-      "market_price": 49.23,
+      "grade_id": "PSA_10",
+      "market_price": 155.0,
       "volume": null
     },
     {
@@ -5647,15 +5647,8 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2024-06-01",
-      "grade_id": "PSA_10",
-      "market_price": 155.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_200",
-      "month": "2024-05-01",
-      "grade_id": "PSA_10",
-      "market_price": 149.93,
+      "grade_id": "GRADE_9",
+      "market_price": 49.23,
       "volume": null
     },
     {
@@ -5663,6 +5656,13 @@
       "month": "2024-05-01",
       "grade_id": "RAW",
       "market_price": 38.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_200",
+      "month": "2024-05-01",
+      "grade_id": "PSA_10",
+      "market_price": 149.93,
       "volume": null
     },
     {
@@ -5724,15 +5724,22 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2024-02-01",
+      "grade_id": "GRADE_9",
+      "market_price": 49.35,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_200",
+      "month": "2024-02-01",
       "grade_id": "RAW",
       "market_price": 39.87,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_200",
-      "month": "2024-02-01",
+      "month": "2024-01-01",
       "grade_id": "GRADE_9",
-      "market_price": 49.35,
+      "market_price": 51.0,
       "volume": null
     },
     {
@@ -5751,9 +5758,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_200",
-      "month": "2024-01-01",
-      "grade_id": "GRADE_9",
-      "market_price": 51.0,
+      "month": "2023-12-01",
+      "grade_id": "RAW",
+      "market_price": 40.5,
       "volume": null
     },
     {
@@ -5766,13 +5773,6 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2023-12-01",
-      "grade_id": "RAW",
-      "market_price": 40.5,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_200",
-      "month": "2023-12-01",
       "grade_id": "PSA_10",
       "market_price": 246.72,
       "volume": null
@@ -5780,8 +5780,8 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2023-11-01",
-      "grade_id": "RAW",
-      "market_price": 45.77,
+      "grade_id": "PSA_10",
+      "market_price": 271.94,
       "volume": null
     },
     {
@@ -5794,15 +5794,15 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2023-11-01",
-      "grade_id": "PSA_10",
-      "market_price": 271.94,
+      "grade_id": "RAW",
+      "market_price": 45.77,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2023-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 81.0,
+      "grade_id": "RAW",
+      "market_price": 46.58,
       "volume": null
     },
     {
@@ -5815,8 +5815,8 @@
     {
       "card_id": "pokemon_sv3.5_200",
       "month": "2023-10-01",
-      "grade_id": "RAW",
-      "market_price": 46.58,
+      "grade_id": "GRADE_9",
+      "market_price": 81.0,
       "volume": null
     },
     {
@@ -5843,29 +5843,8 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2026-03-01",
-      "grade_id": "PSA_10",
-      "market_price": 293.22,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_201",
-      "month": "2026-03-01",
-      "grade_id": "SGC_10",
-      "market_price": 136.5,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_201",
-      "month": "2026-03-01",
-      "grade_id": "CGC_10_PRISTINE",
-      "market_price": 301.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_201",
-      "month": "2026-03-01",
-      "grade_id": "BGS_10_BL",
-      "market_price": 1905.0,
+      "grade_id": "RAW",
+      "market_price": 68.24,
       "volume": null
     },
     {
@@ -5878,8 +5857,43 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2026-03-01",
+      "grade_id": "CGC_10",
+      "market_price": 117.19,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_201",
+      "month": "2026-03-01",
       "grade_id": "BGS_10",
       "market_price": 381.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_201",
+      "month": "2026-03-01",
+      "grade_id": "PSA_10",
+      "market_price": 293.22,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_201",
+      "month": "2026-03-01",
+      "grade_id": "CGC_10_PRISTINE",
+      "market_price": 301.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_201",
+      "month": "2026-03-01",
+      "grade_id": "SGC_10",
+      "market_price": 136.5,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_201",
+      "month": "2026-03-01",
+      "grade_id": "TAG_10",
+      "market_price": 243.0,
       "volume": null
     },
     {
@@ -5892,22 +5906,8 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2026-03-01",
-      "grade_id": "CGC_10",
-      "market_price": 117.19,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_201",
-      "month": "2026-03-01",
-      "grade_id": "RAW",
-      "market_price": 68.24,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_201",
-      "month": "2026-03-01",
-      "grade_id": "TAG_10",
-      "market_price": 243.0,
+      "grade_id": "BGS_10_BL",
+      "market_price": 1905.0,
       "volume": null
     },
     {
@@ -5934,15 +5934,15 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2026-01-01",
-      "grade_id": "RAW",
-      "market_price": 44.62,
+      "grade_id": "PSA_10",
+      "market_price": 250.0,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2026-01-01",
-      "grade_id": "PSA_10",
-      "market_price": 250.0,
+      "grade_id": "RAW",
+      "market_price": 44.62,
       "volume": null
     },
     {
@@ -5962,22 +5962,15 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2025-12-01",
-      "grade_id": "PSA_10",
-      "market_price": 238.39,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_201",
-      "month": "2025-12-01",
       "grade_id": "RAW",
       "market_price": 43.0,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_201",
-      "month": "2025-11-01",
-      "grade_id": "RAW",
-      "market_price": 43.75,
+      "month": "2025-12-01",
+      "grade_id": "PSA_10",
+      "market_price": 238.39,
       "volume": null
     },
     {
@@ -5996,6 +5989,13 @@
     },
     {
       "card_id": "pokemon_sv3.5_201",
+      "month": "2025-11-01",
+      "grade_id": "RAW",
+      "market_price": 43.75,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_201",
       "month": "2025-10-01",
       "grade_id": "RAW",
       "market_price": 49.5,
@@ -6004,15 +6004,15 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2025-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 62.09,
+      "grade_id": "PSA_10",
+      "market_price": 369.99,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2025-10-01",
-      "grade_id": "PSA_10",
-      "market_price": 369.99,
+      "grade_id": "GRADE_9",
+      "market_price": 62.09,
       "volume": null
     },
     {
@@ -6039,13 +6039,6 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2025-08-01",
-      "grade_id": "PSA_10",
-      "market_price": 213.99,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_201",
-      "month": "2025-08-01",
       "grade_id": "RAW",
       "market_price": 39.8,
       "volume": null
@@ -6055,6 +6048,13 @@
       "month": "2025-08-01",
       "grade_id": "GRADE_9",
       "market_price": 46.65,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_201",
+      "month": "2025-08-01",
+      "grade_id": "PSA_10",
+      "market_price": 213.99,
       "volume": null
     },
     {
@@ -6081,15 +6081,15 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2025-06-01",
-      "grade_id": "PSA_10",
-      "market_price": 170.0,
+      "grade_id": "RAW",
+      "market_price": 32.5,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2025-06-01",
-      "grade_id": "RAW",
-      "market_price": 32.5,
+      "grade_id": "PSA_10",
+      "market_price": 170.0,
       "volume": null
     },
     {
@@ -6130,15 +6130,15 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2025-04-01",
-      "grade_id": "GRADE_9",
-      "market_price": 46.61,
+      "grade_id": "PSA_10",
+      "market_price": 189.0,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2025-04-01",
-      "grade_id": "PSA_10",
-      "market_price": 189.0,
+      "grade_id": "GRADE_9",
+      "market_price": 46.61,
       "volume": null
     },
     {
@@ -6186,6 +6186,13 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2025-01-01",
+      "grade_id": "RAW",
+      "market_price": 43.3,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_201",
+      "month": "2025-01-01",
       "grade_id": "GRADE_9",
       "market_price": 46.26,
       "volume": null
@@ -6199,16 +6206,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_201",
-      "month": "2025-01-01",
-      "grade_id": "RAW",
-      "market_price": 43.3,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_201",
       "month": "2024-12-01",
-      "grade_id": "RAW",
-      "market_price": 41.12,
+      "grade_id": "PSA_10",
+      "market_price": 165.0,
       "volume": null
     },
     {
@@ -6221,15 +6221,15 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2024-12-01",
-      "grade_id": "PSA_10",
-      "market_price": 165.0,
+      "grade_id": "RAW",
+      "market_price": 41.12,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2024-11-01",
-      "grade_id": "GRADE_9",
-      "market_price": 44.73,
+      "grade_id": "RAW",
+      "market_price": 39.0,
       "volume": null
     },
     {
@@ -6242,15 +6242,15 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2024-11-01",
-      "grade_id": "RAW",
-      "market_price": 39.0,
+      "grade_id": "GRADE_9",
+      "market_price": 44.73,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2024-10-01",
-      "grade_id": "PSA_10",
-      "market_price": 156.13,
+      "grade_id": "GRADE_9",
+      "market_price": 38.6,
       "volume": null
     },
     {
@@ -6263,8 +6263,8 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2024-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 38.6,
+      "grade_id": "PSA_10",
+      "market_price": 156.13,
       "volume": null
     },
     {
@@ -6291,6 +6291,13 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2024-08-01",
+      "grade_id": "RAW",
+      "market_price": 27.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_201",
+      "month": "2024-08-01",
       "grade_id": "PSA_10",
       "market_price": 107.5,
       "volume": null
@@ -6304,16 +6311,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_201",
-      "month": "2024-08-01",
-      "grade_id": "RAW",
-      "market_price": 27.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_201",
       "month": "2024-07-01",
-      "grade_id": "PSA_10",
-      "market_price": 116.77,
+      "grade_id": "GRADE_9",
+      "market_price": 35.62,
       "volume": null
     },
     {
@@ -6326,8 +6326,8 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2024-07-01",
-      "grade_id": "GRADE_9",
-      "market_price": 35.62,
+      "grade_id": "PSA_10",
+      "market_price": 116.77,
       "volume": null
     },
     {
@@ -6354,8 +6354,8 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2024-05-01",
-      "grade_id": "GRADE_9",
-      "market_price": 31.0,
+      "grade_id": "RAW",
+      "market_price": 27.13,
       "volume": null
     },
     {
@@ -6368,8 +6368,8 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2024-05-01",
-      "grade_id": "RAW",
-      "market_price": 27.13,
+      "grade_id": "GRADE_9",
+      "market_price": 31.0,
       "volume": null
     },
     {
@@ -6417,13 +6417,6 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2024-02-01",
-      "grade_id": "GRADE_9",
-      "market_price": 36.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_201",
-      "month": "2024-02-01",
       "grade_id": "RAW",
       "market_price": 26.01,
       "volume": null
@@ -6437,9 +6430,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_201",
+      "month": "2024-02-01",
+      "grade_id": "GRADE_9",
+      "market_price": 36.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_201",
       "month": "2024-01-01",
-      "grade_id": "PSA_10",
-      "market_price": 132.5,
+      "grade_id": "GRADE_9",
+      "market_price": 37.5,
       "volume": null
     },
     {
@@ -6452,8 +6452,8 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2024-01-01",
-      "grade_id": "GRADE_9",
-      "market_price": 37.5,
+      "grade_id": "PSA_10",
+      "market_price": 132.5,
       "volume": null
     },
     {
@@ -6487,22 +6487,22 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2023-11-01",
-      "grade_id": "RAW",
-      "market_price": 35.13,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_201",
-      "month": "2023-11-01",
       "grade_id": "GRADE_9",
       "market_price": 70.32,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_201",
+      "month": "2023-11-01",
+      "grade_id": "RAW",
+      "market_price": 35.13,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_201",
       "month": "2023-10-01",
-      "grade_id": "PSA_10",
-      "market_price": 216.5,
+      "grade_id": "GRADE_9",
+      "market_price": 60.87,
       "volume": null
     },
     {
@@ -6515,8 +6515,8 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2023-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 60.87,
+      "grade_id": "PSA_10",
+      "market_price": 216.5,
       "volume": null
     },
     {
@@ -6529,22 +6529,15 @@
     {
       "card_id": "pokemon_sv3.5_201",
       "month": "2023-09-01",
-      "grade_id": "GRADE_9",
-      "market_price": 86.97,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_201",
-      "month": "2023-09-01",
       "grade_id": "PSA_10",
       "market_price": 329.23,
       "volume": null
     },
     {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2026-03-01",
-      "grade_id": "SGC_10",
-      "market_price": 134.0,
+      "card_id": "pokemon_sv3.5_201",
+      "month": "2023-09-01",
+      "grade_id": "GRADE_9",
+      "market_price": 86.97,
       "volume": null
     },
     {
@@ -6552,6 +6545,41 @@
       "month": "2026-03-01",
       "grade_id": "GRADE_9",
       "market_price": 99.5,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2026-03-01",
+      "grade_id": "BGS_10",
+      "market_price": 610.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2026-03-01",
+      "grade_id": "PSA_10",
+      "market_price": 429.36,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2026-03-01",
+      "grade_id": "CGC_10_PRISTINE",
+      "market_price": 442.5,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2026-03-01",
+      "grade_id": "CGC_10",
+      "market_price": 141.29,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2026-03-01",
+      "grade_id": "RAW",
+      "market_price": 105.0,
       "volume": null
     },
     {
@@ -6571,8 +6599,8 @@
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2026-03-01",
-      "grade_id": "CGC_10_PRISTINE",
-      "market_price": 442.5,
+      "grade_id": "SGC_10",
+      "market_price": 134.0,
       "volume": null
     },
     {
@@ -6580,34 +6608,6 @@
       "month": "2026-03-01",
       "grade_id": "TAG_10",
       "market_price": 306.5,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2026-03-01",
-      "grade_id": "CGC_10",
-      "market_price": 141.29,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2026-03-01",
-      "grade_id": "PSA_10",
-      "market_price": 429.36,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2026-03-01",
-      "grade_id": "BGS_10",
-      "market_price": 610.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2026-03-01",
-      "grade_id": "RAW",
-      "market_price": 105.0,
       "volume": null
     },
     {
@@ -6634,6 +6634,13 @@
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2026-01-01",
+      "grade_id": "GRADE_9",
+      "market_price": 73.73,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2026-01-01",
       "grade_id": "PSA_10",
       "market_price": 294.96,
       "volume": null
@@ -6647,16 +6654,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_202",
-      "month": "2026-01-01",
-      "grade_id": "GRADE_9",
-      "market_price": 73.73,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
       "month": "2025-12-01",
-      "grade_id": "GRADE_9",
-      "market_price": 71.66,
+      "grade_id": "RAW",
+      "market_price": 65.79,
       "volume": null
     },
     {
@@ -6669,8 +6669,8 @@
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2025-12-01",
-      "grade_id": "RAW",
-      "market_price": 65.79,
+      "grade_id": "GRADE_9",
+      "market_price": 71.66,
       "volume": null
     },
     {
@@ -6697,15 +6697,15 @@
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2025-10-01",
-      "grade_id": "PSA_10",
-      "market_price": 387.5,
+      "grade_id": "GRADE_9",
+      "market_price": 87.13,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2025-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 87.13,
+      "grade_id": "PSA_10",
+      "market_price": 387.5,
       "volume": null
     },
     {
@@ -6760,13 +6760,6 @@
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2025-07-01",
-      "grade_id": "GRADE_9",
-      "market_price": 54.25,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2025-07-01",
       "grade_id": "RAW",
       "market_price": 53.11,
       "volume": null
@@ -6780,9 +6773,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_202",
-      "month": "2025-06-01",
-      "grade_id": "PSA_10",
-      "market_price": 200.82,
+      "month": "2025-07-01",
+      "grade_id": "GRADE_9",
+      "market_price": 54.25,
       "volume": null
     },
     {
@@ -6801,6 +6794,13 @@
     },
     {
       "card_id": "pokemon_sv3.5_202",
+      "month": "2025-06-01",
+      "grade_id": "PSA_10",
+      "market_price": 200.82,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
       "month": "2025-05-01",
       "grade_id": "PSA_10",
       "market_price": 207.8,
@@ -6809,15 +6809,15 @@
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2025-05-01",
-      "grade_id": "GRADE_9",
-      "market_price": 53.09,
+      "grade_id": "RAW",
+      "market_price": 49.99,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2025-05-01",
-      "grade_id": "RAW",
-      "market_price": 49.99,
+      "grade_id": "GRADE_9",
+      "market_price": 53.09,
       "volume": null
     },
     {
@@ -6844,6 +6844,13 @@
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2025-03-01",
+      "grade_id": "PSA_10",
+      "market_price": 273.46,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2025-03-01",
       "grade_id": "GRADE_9",
       "market_price": 62.43,
       "volume": null
@@ -6857,9 +6864,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_202",
-      "month": "2025-03-01",
+      "month": "2025-02-01",
       "grade_id": "PSA_10",
-      "market_price": 273.46,
+      "market_price": 275.44,
       "volume": null
     },
     {
@@ -6874,13 +6881,6 @@
       "month": "2025-02-01",
       "grade_id": "RAW",
       "market_price": 63.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2025-02-01",
-      "grade_id": "PSA_10",
-      "market_price": 275.44,
       "volume": null
     },
     {
@@ -6907,13 +6907,6 @@
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2024-12-01",
-      "grade_id": "GRADE_9",
-      "market_price": 50.28,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2024-12-01",
       "grade_id": "RAW",
       "market_price": 46.25,
       "volume": null
@@ -6927,9 +6920,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_202",
-      "month": "2024-11-01",
+      "month": "2024-12-01",
       "grade_id": "GRADE_9",
-      "market_price": 46.0,
+      "market_price": 50.28,
       "volume": null
     },
     {
@@ -6948,9 +6941,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_202",
-      "month": "2024-10-01",
-      "grade_id": "PSA_10",
-      "market_price": 170.0,
+      "month": "2024-11-01",
+      "grade_id": "GRADE_9",
+      "market_price": 46.0,
       "volume": null
     },
     {
@@ -6963,8 +6956,22 @@
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2024-10-01",
+      "grade_id": "PSA_10",
+      "market_price": 170.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2024-10-01",
       "grade_id": "RAW",
       "market_price": 46.5,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2024-09-01",
+      "grade_id": "PSA_10",
+      "market_price": 151.25,
       "volume": null
     },
     {
@@ -6983,9 +6990,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_202",
-      "month": "2024-09-01",
+      "month": "2024-08-01",
+      "grade_id": "GRADE_9",
+      "market_price": 37.14,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2024-08-01",
       "grade_id": "PSA_10",
-      "market_price": 151.25,
+      "market_price": 144.99,
       "volume": null
     },
     {
@@ -6997,16 +7011,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_202",
-      "month": "2024-08-01",
-      "grade_id": "GRADE_9",
-      "market_price": 37.14,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2024-08-01",
-      "grade_id": "PSA_10",
-      "market_price": 144.99,
+      "month": "2024-07-01",
+      "grade_id": "RAW",
+      "market_price": 38.45,
       "volume": null
     },
     {
@@ -7025,20 +7032,6 @@
     },
     {
       "card_id": "pokemon_sv3.5_202",
-      "month": "2024-07-01",
-      "grade_id": "RAW",
-      "market_price": 38.45,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2024-06-01",
-      "grade_id": "RAW",
-      "market_price": 34.23,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
       "month": "2024-06-01",
       "grade_id": "GRADE_9",
       "market_price": 38.31,
@@ -7053,9 +7046,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_202",
+      "month": "2024-06-01",
+      "grade_id": "RAW",
+      "market_price": 34.23,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
       "month": "2024-05-01",
-      "grade_id": "GRADE_9",
-      "market_price": 39.0,
+      "grade_id": "RAW",
+      "market_price": 36.5,
       "volume": null
     },
     {
@@ -7068,8 +7068,15 @@
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2024-05-01",
-      "grade_id": "RAW",
-      "market_price": 36.5,
+      "grade_id": "GRADE_9",
+      "market_price": 39.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2024-04-01",
+      "grade_id": "PSA_10",
+      "market_price": 105.56,
       "volume": null
     },
     {
@@ -7088,27 +7095,6 @@
     },
     {
       "card_id": "pokemon_sv3.5_202",
-      "month": "2024-04-01",
-      "grade_id": "PSA_10",
-      "market_price": 105.56,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2024-03-01",
-      "grade_id": "RAW",
-      "market_price": 32.5,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2024-03-01",
-      "grade_id": "GRADE_9",
-      "market_price": 37.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
       "month": "2024-03-01",
       "grade_id": "PSA_10",
       "market_price": 95.0,
@@ -7116,9 +7102,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_202",
-      "month": "2024-02-01",
+      "month": "2024-03-01",
       "grade_id": "GRADE_9",
       "market_price": 37.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2024-03-01",
+      "grade_id": "RAW",
+      "market_price": 32.5,
       "volume": null
     },
     {
@@ -7137,6 +7130,20 @@
     },
     {
       "card_id": "pokemon_sv3.5_202",
+      "month": "2024-02-01",
+      "grade_id": "GRADE_9",
+      "market_price": 37.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2024-01-01",
+      "grade_id": "RAW",
+      "market_price": 34.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
       "month": "2024-01-01",
       "grade_id": "PSA_10",
       "market_price": 134.53,
@@ -7145,29 +7152,8 @@
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2024-01-01",
-      "grade_id": "RAW",
-      "market_price": 34.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2024-01-01",
       "grade_id": "GRADE_9",
       "market_price": 44.5,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2023-12-01",
-      "grade_id": "GRADE_9",
-      "market_price": 44.5,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_202",
-      "month": "2023-12-01",
-      "grade_id": "RAW",
-      "market_price": 34.0,
       "volume": null
     },
     {
@@ -7175,6 +7161,20 @@
       "month": "2023-12-01",
       "grade_id": "PSA_10",
       "market_price": 176.25,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2023-12-01",
+      "grade_id": "RAW",
+      "market_price": 34.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_202",
+      "month": "2023-12-01",
+      "grade_id": "GRADE_9",
+      "market_price": 44.5,
       "volume": null
     },
     {
@@ -7187,15 +7187,15 @@
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2023-11-01",
-      "grade_id": "RAW",
-      "market_price": 38.0,
+      "grade_id": "GRADE_9",
+      "market_price": 59.5,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2023-11-01",
-      "grade_id": "GRADE_9",
-      "market_price": 59.5,
+      "grade_id": "RAW",
+      "market_price": 38.0,
       "volume": null
     },
     {
@@ -7222,15 +7222,15 @@
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2023-09-01",
-      "grade_id": "RAW",
-      "market_price": 48.89,
+      "grade_id": "GRADE_9",
+      "market_price": 72.64,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_202",
       "month": "2023-09-01",
-      "grade_id": "GRADE_9",
-      "market_price": 72.64,
+      "grade_id": "RAW",
+      "market_price": 48.89,
       "volume": null
     },
     {
@@ -7243,8 +7243,8 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2026-03-01",
-      "grade_id": "GRADE_9",
-      "market_price": 24.41,
+      "grade_id": "BGS_10",
+      "market_price": 126.0,
       "volume": null
     },
     {
@@ -7257,15 +7257,22 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2026-03-01",
-      "grade_id": "CGC_10",
-      "market_price": 34.7,
+      "grade_id": "CGC_10_PRISTINE",
+      "market_price": 122.5,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2026-03-01",
-      "grade_id": "CGC_10_PRISTINE",
-      "market_price": 122.5,
+      "grade_id": "SGC_10",
+      "market_price": 42.5,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_203",
+      "month": "2026-03-01",
+      "grade_id": "ACE_10",
+      "market_price": 72.08,
       "volume": null
     },
     {
@@ -7285,29 +7292,22 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2026-03-01",
-      "grade_id": "SGC_10",
-      "market_price": 42.5,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_203",
-      "month": "2026-03-01",
-      "grade_id": "BGS_10",
-      "market_price": 126.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_203",
-      "month": "2026-03-01",
-      "grade_id": "ACE_10",
-      "market_price": 72.08,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_203",
-      "month": "2026-03-01",
       "grade_id": "RAW",
       "market_price": 14.99,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_203",
+      "month": "2026-03-01",
+      "grade_id": "GRADE_9",
+      "market_price": 24.41,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_203",
+      "month": "2026-03-01",
+      "grade_id": "CGC_10",
+      "market_price": 34.7,
       "volume": null
     },
     {
@@ -7320,15 +7320,15 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2026-02-01",
-      "grade_id": "GRADE_9",
-      "market_price": 24.49,
+      "grade_id": "PSA_10",
+      "market_price": 94.0,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2026-02-01",
-      "grade_id": "PSA_10",
-      "market_price": 94.0,
+      "grade_id": "GRADE_9",
+      "market_price": 24.49,
       "volume": null
     },
     {
@@ -7341,15 +7341,15 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2026-01-01",
-      "grade_id": "RAW",
-      "market_price": 15.19,
+      "grade_id": "PSA_10",
+      "market_price": 93.28,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2026-01-01",
-      "grade_id": "PSA_10",
-      "market_price": 93.28,
+      "grade_id": "RAW",
+      "market_price": 15.19,
       "volume": null
     },
     {
@@ -7376,15 +7376,15 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2025-11-01",
-      "grade_id": "PSA_10",
-      "market_price": 97.57,
+      "grade_id": "GRADE_9",
+      "market_price": 19.99,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2025-11-01",
-      "grade_id": "GRADE_9",
-      "market_price": 19.99,
+      "grade_id": "PSA_10",
+      "market_price": 97.57,
       "volume": null
     },
     {
@@ -7397,8 +7397,8 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2025-10-01",
-      "grade_id": "PSA_10",
-      "market_price": 103.97,
+      "grade_id": "GRADE_9",
+      "market_price": 19.9,
       "volume": null
     },
     {
@@ -7411,15 +7411,8 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2025-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 19.9,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_203",
-      "month": "2025-09-01",
-      "grade_id": "RAW",
-      "market_price": 16.63,
+      "grade_id": "PSA_10",
+      "market_price": 103.97,
       "volume": null
     },
     {
@@ -7438,6 +7431,20 @@
     },
     {
       "card_id": "pokemon_sv3.5_203",
+      "month": "2025-09-01",
+      "grade_id": "RAW",
+      "market_price": 16.63,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_203",
+      "month": "2025-08-01",
+      "grade_id": "GRADE_9",
+      "market_price": 18.52,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_203",
       "month": "2025-08-01",
       "grade_id": "RAW",
       "market_price": 13.5,
@@ -7452,20 +7459,6 @@
     },
     {
       "card_id": "pokemon_sv3.5_203",
-      "month": "2025-08-01",
-      "grade_id": "GRADE_9",
-      "market_price": 18.52,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_203",
-      "month": "2025-07-01",
-      "grade_id": "RAW",
-      "market_price": 12.99,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_203",
       "month": "2025-07-01",
       "grade_id": "PSA_10",
       "market_price": 83.74,
@@ -7476,6 +7469,13 @@
       "month": "2025-07-01",
       "grade_id": "GRADE_9",
       "market_price": 17.44,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_203",
+      "month": "2025-07-01",
+      "grade_id": "RAW",
+      "market_price": 12.99,
       "volume": null
     },
     {
@@ -7502,8 +7502,8 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2025-05-01",
-      "grade_id": "GRADE_9",
-      "market_price": 21.71,
+      "grade_id": "PSA_10",
+      "market_price": 87.5,
       "volume": null
     },
     {
@@ -7516,15 +7516,15 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2025-05-01",
-      "grade_id": "PSA_10",
-      "market_price": 87.5,
+      "grade_id": "GRADE_9",
+      "market_price": 21.71,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2025-04-01",
-      "grade_id": "GRADE_9",
-      "market_price": 19.5,
+      "grade_id": "PSA_10",
+      "market_price": 102.94,
       "volume": null
     },
     {
@@ -7537,15 +7537,8 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2025-04-01",
-      "grade_id": "PSA_10",
-      "market_price": 102.94,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_203",
-      "month": "2025-03-01",
       "grade_id": "GRADE_9",
-      "market_price": 22.3,
+      "market_price": 19.5,
       "volume": null
     },
     {
@@ -7564,9 +7557,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_203",
-      "month": "2025-02-01",
-      "grade_id": "RAW",
-      "market_price": 19.5,
+      "month": "2025-03-01",
+      "grade_id": "GRADE_9",
+      "market_price": 22.3,
       "volume": null
     },
     {
@@ -7585,9 +7578,23 @@
     },
     {
       "card_id": "pokemon_sv3.5_203",
+      "month": "2025-02-01",
+      "grade_id": "RAW",
+      "market_price": 19.5,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_203",
       "month": "2025-01-01",
       "grade_id": "RAW",
       "market_price": 18.56,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_203",
+      "month": "2025-01-01",
+      "grade_id": "PSA_10",
+      "market_price": 90.0,
       "volume": null
     },
     {
@@ -7599,9 +7606,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_203",
-      "month": "2025-01-01",
+      "month": "2024-12-01",
       "grade_id": "PSA_10",
-      "market_price": 90.0,
+      "market_price": 80.16,
       "volume": null
     },
     {
@@ -7620,9 +7627,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_203",
-      "month": "2024-12-01",
+      "month": "2024-11-01",
+      "grade_id": "GRADE_9",
+      "market_price": 19.94,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_203",
+      "month": "2024-11-01",
       "grade_id": "PSA_10",
-      "market_price": 80.16,
+      "market_price": 79.5,
       "volume": null
     },
     {
@@ -7634,16 +7648,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_203",
-      "month": "2024-11-01",
-      "grade_id": "GRADE_9",
-      "market_price": 19.94,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_203",
-      "month": "2024-11-01",
+      "month": "2024-10-01",
       "grade_id": "PSA_10",
-      "market_price": 79.5,
+      "market_price": 77.92,
       "volume": null
     },
     {
@@ -7662,9 +7669,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_203",
-      "month": "2024-10-01",
-      "grade_id": "PSA_10",
-      "market_price": 77.92,
+      "month": "2024-09-01",
+      "grade_id": "RAW",
+      "market_price": 15.0,
       "volume": null
     },
     {
@@ -7677,15 +7684,15 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2024-09-01",
-      "grade_id": "RAW",
-      "market_price": 15.0,
+      "grade_id": "GRADE_9",
+      "market_price": 19.73,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_203",
-      "month": "2024-09-01",
-      "grade_id": "GRADE_9",
-      "market_price": 19.73,
+      "month": "2024-08-01",
+      "grade_id": "RAW",
+      "market_price": 11.81,
       "volume": null
     },
     {
@@ -7700,13 +7707,6 @@
       "month": "2024-08-01",
       "grade_id": "PSA_10",
       "market_price": 80.07,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_203",
-      "month": "2024-08-01",
-      "grade_id": "RAW",
-      "market_price": 11.81,
       "volume": null
     },
     {
@@ -7761,15 +7761,22 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2024-05-01",
+      "grade_id": "GRADE_9",
+      "market_price": 20.5,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_203",
+      "month": "2024-05-01",
       "grade_id": "RAW",
       "market_price": 16.23,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_203",
-      "month": "2024-05-01",
-      "grade_id": "GRADE_9",
-      "market_price": 20.5,
+      "month": "2024-04-01",
+      "grade_id": "PSA_10",
+      "market_price": 72.0,
       "volume": null
     },
     {
@@ -7788,9 +7795,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_203",
-      "month": "2024-04-01",
-      "grade_id": "PSA_10",
-      "market_price": 72.0,
+      "month": "2024-03-01",
+      "grade_id": "RAW",
+      "market_price": 18.96,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_203",
+      "month": "2024-03-01",
+      "grade_id": "GRADE_9",
+      "market_price": 23.75,
       "volume": null
     },
     {
@@ -7802,16 +7816,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_203",
-      "month": "2024-03-01",
-      "grade_id": "RAW",
-      "market_price": 18.96,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_203",
-      "month": "2024-03-01",
+      "month": "2024-02-01",
       "grade_id": "GRADE_9",
-      "market_price": 23.75,
+      "market_price": 25.0,
       "volume": null
     },
     {
@@ -7830,16 +7837,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_203",
-      "month": "2024-02-01",
-      "grade_id": "GRADE_9",
-      "market_price": 25.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_203",
       "month": "2024-01-01",
-      "grade_id": "RAW",
-      "market_price": 21.33,
+      "grade_id": "GRADE_9",
+      "market_price": 23.14,
       "volume": null
     },
     {
@@ -7852,15 +7852,15 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2024-01-01",
-      "grade_id": "GRADE_9",
-      "market_price": 23.14,
+      "grade_id": "RAW",
+      "market_price": 21.33,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2023-12-01",
-      "grade_id": "PSA_10",
-      "market_price": 153.96,
+      "grade_id": "GRADE_9",
+      "market_price": 32.19,
       "volume": null
     },
     {
@@ -7873,8 +7873,15 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2023-12-01",
-      "grade_id": "GRADE_9",
-      "market_price": 32.19,
+      "grade_id": "PSA_10",
+      "market_price": 153.96,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_203",
+      "month": "2023-11-01",
+      "grade_id": "PSA_10",
+      "market_price": 202.5,
       "volume": null
     },
     {
@@ -7893,9 +7900,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_203",
-      "month": "2023-11-01",
-      "grade_id": "PSA_10",
-      "market_price": 202.5,
+      "month": "2023-10-01",
+      "grade_id": "GRADE_9",
+      "market_price": 50.88,
       "volume": null
     },
     {
@@ -7903,13 +7910,6 @@
       "month": "2023-10-01",
       "grade_id": "RAW",
       "market_price": 28.69,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_203",
-      "month": "2023-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 50.88,
       "volume": null
     },
     {
@@ -7929,57 +7929,15 @@
     {
       "card_id": "pokemon_sv3.5_203",
       "month": "2023-09-01",
-      "grade_id": "RAW",
-      "market_price": 57.91,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_203",
-      "month": "2023-09-01",
       "grade_id": "GRADE_9",
       "market_price": 104.85,
       "volume": null
     },
     {
-      "card_id": "pokemon_sv3.5_204",
-      "month": "2026-03-01",
-      "grade_id": "CGC_10",
-      "market_price": 44.99,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
-      "month": "2026-03-01",
-      "grade_id": "BGS_10",
-      "market_price": 144.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
-      "month": "2026-03-01",
-      "grade_id": "GRADE_9",
-      "market_price": 18.84,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
-      "month": "2026-03-01",
+      "card_id": "pokemon_sv3.5_203",
+      "month": "2023-09-01",
       "grade_id": "RAW",
-      "market_price": 17.11,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
-      "month": "2026-03-01",
-      "grade_id": "TAG_10",
-      "market_price": 101.78,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
-      "month": "2026-03-01",
-      "grade_id": "ACE_10",
-      "market_price": 83.21,
+      "market_price": 57.91,
       "volume": null
     },
     {
@@ -7992,8 +7950,36 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2026-03-01",
-      "grade_id": "CGC_10_PRISTINE",
-      "market_price": 177.5,
+      "grade_id": "RAW",
+      "market_price": 17.11,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2026-03-01",
+      "grade_id": "BGS_10_BL",
+      "market_price": 720.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2026-03-01",
+      "grade_id": "ACE_10",
+      "market_price": 83.21,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2026-03-01",
+      "grade_id": "BGS_10",
+      "market_price": 144.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2026-03-01",
+      "grade_id": "CGC_10",
+      "market_price": 44.99,
       "volume": null
     },
     {
@@ -8006,15 +7992,22 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2026-03-01",
-      "grade_id": "BGS_10_BL",
-      "market_price": 720.0,
+      "grade_id": "TAG_10",
+      "market_price": 101.78,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_204",
-      "month": "2026-02-01",
-      "grade_id": "PSA_10",
-      "market_price": 110.0,
+      "month": "2026-03-01",
+      "grade_id": "CGC_10_PRISTINE",
+      "market_price": 177.5,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2026-03-01",
+      "grade_id": "GRADE_9",
+      "market_price": 18.84,
       "volume": null
     },
     {
@@ -8027,6 +8020,13 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2026-02-01",
+      "grade_id": "PSA_10",
+      "market_price": 110.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2026-02-01",
       "grade_id": "GRADE_9",
       "market_price": 18.67,
       "volume": null
@@ -8034,8 +8034,8 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2026-01-01",
-      "grade_id": "GRADE_9",
-      "market_price": 28.0,
+      "grade_id": "PSA_10",
+      "market_price": 90.99,
       "volume": null
     },
     {
@@ -8048,8 +8048,8 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2026-01-01",
-      "grade_id": "PSA_10",
-      "market_price": 90.99,
+      "grade_id": "GRADE_9",
+      "market_price": 28.0,
       "volume": null
     },
     {
@@ -8062,15 +8062,22 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2025-12-01",
+      "grade_id": "GRADE_9",
+      "market_price": 19.5,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2025-12-01",
       "grade_id": "PSA_10",
       "market_price": 100.85,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_204",
-      "month": "2025-12-01",
-      "grade_id": "GRADE_9",
-      "market_price": 19.5,
+      "month": "2025-11-01",
+      "grade_id": "PSA_10",
+      "market_price": 95.35,
       "volume": null
     },
     {
@@ -8089,16 +8096,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_204",
-      "month": "2025-11-01",
-      "grade_id": "PSA_10",
-      "market_price": 95.35,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
       "month": "2025-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 22.99,
+      "grade_id": "PSA_10",
+      "market_price": 110.0,
       "volume": null
     },
     {
@@ -8111,8 +8111,8 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2025-10-01",
-      "grade_id": "PSA_10",
-      "market_price": 110.0,
+      "grade_id": "GRADE_9",
+      "market_price": 22.99,
       "volume": null
     },
     {
@@ -8125,22 +8125,22 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2025-09-01",
-      "grade_id": "PSA_10",
-      "market_price": 98.41,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
-      "month": "2025-09-01",
       "grade_id": "GRADE_9",
       "market_price": 21.25,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_204",
-      "month": "2025-08-01",
+      "month": "2025-09-01",
       "grade_id": "PSA_10",
-      "market_price": 98.55,
+      "market_price": 98.41,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2025-08-01",
+      "grade_id": "RAW",
+      "market_price": 13.1,
       "volume": null
     },
     {
@@ -8153,15 +8153,8 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2025-08-01",
-      "grade_id": "RAW",
-      "market_price": 13.1,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
-      "month": "2025-07-01",
-      "grade_id": "GRADE_9",
-      "market_price": 15.5,
+      "grade_id": "PSA_10",
+      "market_price": 98.55,
       "volume": null
     },
     {
@@ -8180,9 +8173,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_204",
-      "month": "2025-06-01",
-      "grade_id": "PSA_10",
-      "market_price": 130.13,
+      "month": "2025-07-01",
+      "grade_id": "GRADE_9",
+      "market_price": 15.5,
       "volume": null
     },
     {
@@ -8197,6 +8190,13 @@
       "month": "2025-06-01",
       "grade_id": "RAW",
       "market_price": 15.92,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2025-06-01",
+      "grade_id": "PSA_10",
+      "market_price": 130.13,
       "volume": null
     },
     {
@@ -8223,6 +8223,13 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2025-04-01",
+      "grade_id": "RAW",
+      "market_price": 18.49,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2025-04-01",
       "grade_id": "GRADE_9",
       "market_price": 30.02,
       "volume": null
@@ -8236,9 +8243,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_204",
-      "month": "2025-04-01",
+      "month": "2025-03-01",
       "grade_id": "RAW",
-      "market_price": 18.49,
+      "market_price": 18.9,
       "volume": null
     },
     {
@@ -8246,13 +8253,6 @@
       "month": "2025-03-01",
       "grade_id": "PSA_10",
       "market_price": 189.97,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
-      "month": "2025-03-01",
-      "grade_id": "RAW",
-      "market_price": 18.9,
       "volume": null
     },
     {
@@ -8272,15 +8272,15 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2025-02-01",
-      "grade_id": "RAW",
-      "market_price": 20.03,
+      "grade_id": "GRADE_9",
+      "market_price": 33.04,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2025-02-01",
-      "grade_id": "GRADE_9",
-      "market_price": 33.04,
+      "grade_id": "RAW",
+      "market_price": 20.03,
       "volume": null
     },
     {
@@ -8328,6 +8328,13 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2024-11-01",
+      "grade_id": "GRADE_9",
+      "market_price": 14.14,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2024-11-01",
       "grade_id": "RAW",
       "market_price": 11.0,
       "volume": null
@@ -8341,23 +8348,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_204",
-      "month": "2024-11-01",
-      "grade_id": "GRADE_9",
-      "market_price": 14.14,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
       "month": "2024-10-01",
       "grade_id": "PSA_10",
       "market_price": 71.81,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
-      "month": "2024-10-01",
-      "grade_id": "RAW",
-      "market_price": 9.44,
       "volume": null
     },
     {
@@ -8369,9 +8362,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_204",
-      "month": "2024-09-01",
-      "grade_id": "PSA_10",
-      "market_price": 79.36,
+      "month": "2024-10-01",
+      "grade_id": "RAW",
+      "market_price": 9.44,
       "volume": null
     },
     {
@@ -8386,6 +8379,13 @@
       "month": "2024-09-01",
       "grade_id": "RAW",
       "market_price": 10.51,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2024-09-01",
+      "grade_id": "PSA_10",
+      "market_price": 79.36,
       "volume": null
     },
     {
@@ -8412,15 +8412,15 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2024-07-01",
-      "grade_id": "PSA_10",
-      "market_price": 51.63,
+      "grade_id": "GRADE_9",
+      "market_price": 15.13,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2024-07-01",
-      "grade_id": "GRADE_9",
-      "market_price": 15.13,
+      "grade_id": "PSA_10",
+      "market_price": 51.63,
       "volume": null
     },
     {
@@ -8454,13 +8454,6 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2024-05-01",
-      "grade_id": "GRADE_9",
-      "market_price": 13.47,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
-      "month": "2024-05-01",
       "grade_id": "PSA_10",
       "market_price": 45.5,
       "volume": null
@@ -8474,9 +8467,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_204",
-      "month": "2024-04-01",
+      "month": "2024-05-01",
       "grade_id": "GRADE_9",
-      "market_price": 12.31,
+      "market_price": 13.47,
       "volume": null
     },
     {
@@ -8484,6 +8477,13 @@
       "month": "2024-04-01",
       "grade_id": "RAW",
       "market_price": 9.25,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2024-04-01",
+      "grade_id": "GRADE_9",
+      "market_price": 12.31,
       "volume": null
     },
     {
@@ -8524,22 +8524,22 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2024-02-01",
-      "grade_id": "GRADE_9",
-      "market_price": 16.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
-      "month": "2024-02-01",
       "grade_id": "RAW",
       "market_price": 7.99,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_204",
-      "month": "2024-01-01",
+      "month": "2024-02-01",
       "grade_id": "GRADE_9",
-      "market_price": 19.22,
+      "market_price": 16.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2024-01-01",
+      "grade_id": "PSA_10",
+      "market_price": 79.99,
       "volume": null
     },
     {
@@ -8552,8 +8552,8 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2024-01-01",
-      "grade_id": "PSA_10",
-      "market_price": 79.99,
+      "grade_id": "GRADE_9",
+      "market_price": 19.22,
       "volume": null
     },
     {
@@ -8580,13 +8580,6 @@
     {
       "card_id": "pokemon_sv3.5_204",
       "month": "2023-11-01",
-      "grade_id": "PSA_10",
-      "market_price": 78.5,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_204",
-      "month": "2023-11-01",
       "grade_id": "GRADE_9",
       "market_price": 12.87,
       "volume": null
@@ -8600,9 +8593,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_204",
-      "month": "2023-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 16.13,
+      "month": "2023-11-01",
+      "grade_id": "PSA_10",
+      "market_price": 78.5,
       "volume": null
     },
     {
@@ -8610,6 +8603,13 @@
       "month": "2023-10-01",
       "grade_id": "RAW",
       "market_price": 13.77,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_204",
+      "month": "2023-10-01",
+      "grade_id": "GRADE_9",
+      "market_price": 16.13,
       "volume": null
     },
     {
@@ -8629,13 +8629,6 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2026-03-01",
-      "grade_id": "ACE_10",
-      "market_price": 33.45,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
-      "month": "2026-03-01",
       "grade_id": "PSA_10",
       "market_price": 90.13,
       "volume": null
@@ -8643,15 +8636,22 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2026-03-01",
-      "grade_id": "CGC_10_PRISTINE",
-      "market_price": 331.44,
+      "grade_id": "ACE_10",
+      "market_price": 33.45,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2026-03-01",
-      "grade_id": "TAG_10",
-      "market_price": 38.94,
+      "grade_id": "SGC_10",
+      "market_price": 14.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
+      "month": "2026-03-01",
+      "grade_id": "GRADE_9",
+      "market_price": 12.95,
       "volume": null
     },
     {
@@ -8664,8 +8664,22 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2026-03-01",
-      "grade_id": "SGC_10",
-      "market_price": 14.0,
+      "grade_id": "TAG_10",
+      "market_price": 38.94,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
+      "month": "2026-03-01",
+      "grade_id": "CGC_10_PRISTINE",
+      "market_price": 331.44,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
+      "month": "2026-03-01",
+      "grade_id": "RAW",
+      "market_price": 3.78,
       "volume": null
     },
     {
@@ -8684,30 +8698,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_206",
-      "month": "2026-03-01",
-      "grade_id": "GRADE_9",
-      "market_price": 12.95,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
-      "month": "2026-03-01",
-      "grade_id": "RAW",
-      "market_price": 3.78,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
       "month": "2026-02-01",
       "grade_id": "PSA_10",
       "market_price": 74.86,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
-      "month": "2026-02-01",
-      "grade_id": "RAW",
-      "market_price": 2.96,
       "volume": null
     },
     {
@@ -8719,9 +8712,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_206",
+      "month": "2026-02-01",
+      "grade_id": "RAW",
+      "market_price": 2.96,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
       "month": "2026-01-01",
-      "grade_id": "PSA_10",
-      "market_price": 75.28,
+      "grade_id": "RAW",
+      "market_price": 3.47,
       "volume": null
     },
     {
@@ -8734,8 +8734,15 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2026-01-01",
-      "grade_id": "RAW",
-      "market_price": 3.47,
+      "grade_id": "PSA_10",
+      "market_price": 75.28,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
+      "month": "2025-12-01",
+      "grade_id": "GRADE_9",
+      "market_price": 14.69,
       "volume": null
     },
     {
@@ -8754,9 +8761,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_206",
-      "month": "2025-12-01",
-      "grade_id": "GRADE_9",
-      "market_price": 14.69,
+      "month": "2025-11-01",
+      "grade_id": "RAW",
+      "market_price": 3.25,
       "volume": null
     },
     {
@@ -8764,13 +8771,6 @@
       "month": "2025-11-01",
       "grade_id": "PSA_10",
       "market_price": 103.75,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
-      "month": "2025-11-01",
-      "grade_id": "RAW",
-      "market_price": 3.25,
       "volume": null
     },
     {
@@ -8790,22 +8790,15 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2025-10-01",
-      "grade_id": "RAW",
-      "market_price": 2.99,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
-      "month": "2025-10-01",
       "grade_id": "PSA_10",
       "market_price": 63.99,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_206",
-      "month": "2025-09-01",
-      "grade_id": "GRADE_9",
-      "market_price": 12.26,
+      "month": "2025-10-01",
+      "grade_id": "RAW",
+      "market_price": 2.99,
       "volume": null
     },
     {
@@ -8813,6 +8806,13 @@
       "month": "2025-09-01",
       "grade_id": "RAW",
       "market_price": 3.21,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
+      "month": "2025-09-01",
+      "grade_id": "GRADE_9",
+      "market_price": 12.26,
       "volume": null
     },
     {
@@ -8853,15 +8853,15 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2025-07-01",
-      "grade_id": "PSA_10",
-      "market_price": 38.28,
+      "grade_id": "GRADE_9",
+      "market_price": 12.01,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2025-07-01",
-      "grade_id": "GRADE_9",
-      "market_price": 12.01,
+      "grade_id": "PSA_10",
+      "market_price": 38.28,
       "volume": null
     },
     {
@@ -8874,22 +8874,15 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2025-06-01",
-      "grade_id": "RAW",
-      "market_price": 3.94,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
-      "month": "2025-06-01",
       "grade_id": "PSA_10",
       "market_price": 38.18,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_206",
-      "month": "2025-05-01",
-      "grade_id": "PSA_10",
-      "market_price": 35.09,
+      "month": "2025-06-01",
+      "grade_id": "RAW",
+      "market_price": 3.94,
       "volume": null
     },
     {
@@ -8908,9 +8901,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_206",
-      "month": "2025-04-01",
-      "grade_id": "RAW",
-      "market_price": 3.99,
+      "month": "2025-05-01",
+      "grade_id": "PSA_10",
+      "market_price": 35.09,
       "volume": null
     },
     {
@@ -8929,6 +8922,13 @@
     },
     {
       "card_id": "pokemon_sv3.5_206",
+      "month": "2025-04-01",
+      "grade_id": "RAW",
+      "market_price": 3.99,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
       "month": "2025-03-01",
       "grade_id": "RAW",
       "market_price": 4.39,
@@ -8937,15 +8937,15 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2025-03-01",
-      "grade_id": "GRADE_9",
-      "market_price": 11.48,
+      "grade_id": "PSA_10",
+      "market_price": 38.68,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2025-03-01",
-      "grade_id": "PSA_10",
-      "market_price": 38.68,
+      "grade_id": "GRADE_9",
+      "market_price": 11.48,
       "volume": null
     },
     {
@@ -8972,6 +8972,13 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2025-01-01",
+      "grade_id": "RAW",
+      "market_price": 4.76,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
+      "month": "2025-01-01",
       "grade_id": "GRADE_9",
       "market_price": 11.0,
       "volume": null
@@ -8985,23 +8992,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_206",
-      "month": "2025-01-01",
-      "grade_id": "RAW",
-      "market_price": 4.76,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
       "month": "2024-12-01",
       "grade_id": "PSA_10",
       "market_price": 30.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
-      "month": "2024-12-01",
-      "grade_id": "GRADE_9",
-      "market_price": 10.0,
       "volume": null
     },
     {
@@ -9013,9 +9006,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_206",
+      "month": "2024-12-01",
+      "grade_id": "GRADE_9",
+      "market_price": 10.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
       "month": "2024-11-01",
-      "grade_id": "RAW",
-      "market_price": 4.63,
+      "grade_id": "PSA_10",
+      "market_price": 40.5,
       "volume": null
     },
     {
@@ -9028,8 +9028,8 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2024-11-01",
-      "grade_id": "PSA_10",
-      "market_price": 40.5,
+      "grade_id": "RAW",
+      "market_price": 4.63,
       "volume": null
     },
     {
@@ -9042,22 +9042,15 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2024-10-01",
-      "grade_id": "RAW",
-      "market_price": 5.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
-      "month": "2024-10-01",
       "grade_id": "GRADE_9",
       "market_price": 12.0,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_206",
-      "month": "2024-09-01",
+      "month": "2024-10-01",
       "grade_id": "RAW",
-      "market_price": 4.49,
+      "market_price": 5.0,
       "volume": null
     },
     {
@@ -9065,6 +9058,13 @@
       "month": "2024-09-01",
       "grade_id": "PSA_10",
       "market_price": 27.57,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
+      "month": "2024-09-01",
+      "grade_id": "RAW",
+      "market_price": 4.49,
       "volume": null
     },
     {
@@ -9084,15 +9084,22 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2024-08-01",
+      "grade_id": "GRADE_9",
+      "market_price": 11.0,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
+      "month": "2024-08-01",
       "grade_id": "RAW",
       "market_price": 3.14,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_206",
-      "month": "2024-08-01",
-      "grade_id": "GRADE_9",
-      "market_price": 11.0,
+      "month": "2024-07-01",
+      "grade_id": "RAW",
+      "market_price": 4.37,
       "volume": null
     },
     {
@@ -9111,16 +9118,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_206",
-      "month": "2024-07-01",
-      "grade_id": "RAW",
-      "market_price": 4.37,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
       "month": "2024-06-01",
-      "grade_id": "GRADE_9",
-      "market_price": 10.51,
+      "grade_id": "RAW",
+      "market_price": 4.49,
       "volume": null
     },
     {
@@ -9133,8 +9133,15 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2024-06-01",
-      "grade_id": "RAW",
-      "market_price": 4.49,
+      "grade_id": "GRADE_9",
+      "market_price": 10.51,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
+      "month": "2024-05-01",
+      "grade_id": "PSA_10",
+      "market_price": 28.37,
       "volume": null
     },
     {
@@ -9153,7 +9160,7 @@
     },
     {
       "card_id": "pokemon_sv3.5_206",
-      "month": "2024-05-01",
+      "month": "2024-04-01",
       "grade_id": "PSA_10",
       "market_price": 28.37,
       "volume": null
@@ -9174,9 +9181,16 @@
     },
     {
       "card_id": "pokemon_sv3.5_206",
-      "month": "2024-04-01",
+      "month": "2024-03-01",
+      "grade_id": "GRADE_9",
+      "market_price": 9.99,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
+      "month": "2024-03-01",
       "grade_id": "PSA_10",
-      "market_price": 28.37,
+      "market_price": 43.58,
       "volume": null
     },
     {
@@ -9188,16 +9202,9 @@
     },
     {
       "card_id": "pokemon_sv3.5_206",
-      "month": "2024-03-01",
+      "month": "2024-02-01",
       "grade_id": "PSA_10",
       "market_price": 43.58,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
-      "month": "2024-03-01",
-      "grade_id": "GRADE_9",
-      "market_price": 9.99,
       "volume": null
     },
     {
@@ -9205,13 +9212,6 @@
       "month": "2024-02-01",
       "grade_id": "GRADE_9",
       "market_price": 9.91,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
-      "month": "2024-02-01",
-      "grade_id": "PSA_10",
-      "market_price": 43.58,
       "volume": null
     },
     {
@@ -9224,15 +9224,15 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2024-01-01",
-      "grade_id": "PSA_10",
-      "market_price": 46.79,
+      "grade_id": "RAW",
+      "market_price": 5.06,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2024-01-01",
-      "grade_id": "RAW",
-      "market_price": 5.06,
+      "grade_id": "PSA_10",
+      "market_price": 46.79,
       "volume": null
     },
     {
@@ -9245,15 +9245,15 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2023-12-01",
-      "grade_id": "RAW",
-      "market_price": 5.2,
+      "grade_id": "GRADE_9",
+      "market_price": 9.0,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2023-12-01",
-      "grade_id": "GRADE_9",
-      "market_price": 9.0,
+      "grade_id": "RAW",
+      "market_price": 5.2,
       "volume": null
     },
     {
@@ -9273,22 +9273,15 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2023-11-01",
-      "grade_id": "RAW",
-      "market_price": 5.0,
-      "volume": null
-    },
-    {
-      "card_id": "pokemon_sv3.5_206",
-      "month": "2023-11-01",
       "grade_id": "PSA_10",
       "market_price": 54.51,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_206",
-      "month": "2023-10-01",
-      "grade_id": "GRADE_9",
-      "market_price": 18.1,
+      "month": "2023-11-01",
+      "grade_id": "RAW",
+      "market_price": 5.0,
       "volume": null
     },
     {
@@ -9301,6 +9294,13 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2023-10-01",
+      "grade_id": "GRADE_9",
+      "market_price": 18.1,
+      "volume": null
+    },
+    {
+      "card_id": "pokemon_sv3.5_206",
+      "month": "2023-10-01",
       "grade_id": "PSA_10",
       "market_price": 60.92,
       "volume": null
@@ -9308,15 +9308,15 @@
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2023-09-01",
-      "grade_id": "GRADE_9",
-      "market_price": 27.56,
+      "grade_id": "RAW",
+      "market_price": 9.99,
       "volume": null
     },
     {
       "card_id": "pokemon_sv3.5_206",
       "month": "2023-09-01",
-      "grade_id": "RAW",
-      "market_price": 9.99,
+      "grade_id": "GRADE_9",
+      "market_price": 27.56,
       "volume": null
     },
     {
